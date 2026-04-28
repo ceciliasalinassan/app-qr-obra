@@ -1,0 +1,8 @@
+{
+  "appId": "cl.venegaspradenas.asistenciaqr",
+  "appName": "VP Asistencia QR",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
